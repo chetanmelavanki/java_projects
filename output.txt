@@ -1,0 +1,71 @@
+enter a size
+1
+enter a patient id
+1
+enter a name 
+chetan
+enter a adress
+bgk
+enter a age
+22
+enetr a disease
+no
+enter a number
+9035679479
+enter a gender
+male
+Invoked createPatientDetails()
+end of createPatientDetails()
+true
+
+inside getAllpatientDetails ()...fetching the data
+PatientDTO [patientId=1, patientName=chetan, address=bgk, age=22, disease=no, contactNum=9035679479, gender=male]
+end of getpatientDetails
+
+serach for available ID
+1
+inside getPatientId()
+PatientDTO [patientId=1, patientName=chetan, address=bgk, age=22, disease=no, contactNum=9035679479, gender=male]
+
+search for Patient gender
+male
+inside getPatientByGender()..
+PatientDTO [patientId=1, patientName=chetan, address=bgk, age=22, disease=no, contactNum=9035679479, gender=male]
+
+search for contact number
+9767687878
+inside getPatientByGender()..
+patient id  is not available
+
+search for age
+22
+inside getPatientByGender()..
+PatientDTO [patientId=1, patientName=chetan, address=bgk, age=22, disease=no, contactNum=9035679479, gender=male]
+
+search for ID by Name
+chetan
+inside getPatientIdByName()..
+1
+search for patient name by id
+1
+inside getPatientIdByName()..
+chetan
+
+search for patient address by name
+chetan
+inside getPatientIdByName()..
+bgk
+
+search for patient gender by name
+chetan
+inside getPatientIdByName()..
+male
+
+updating contact num by patient name
+chetan 9035674884
+inside updateContactNumByPatientName()..
+updated num:9035674884
+
+deleting a patient detaails
+chetan
+Patient details are deleted
